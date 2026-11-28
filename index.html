@@ -1,19 +1,128 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="ECOMACET: macetas personalizadas hechas con cariño en Uruguay.">
-  <title>ECOMACET | Macetas personalizadas</title><link rel="stylesheet" href="styles.css">
+  <title>ECOMACET | Macetas personalizadas</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<headerclass="header"><a class="logo" href="#inicio">🌿 ECOMACET</a><buttonclass="menu" id="menuBtn" aria-label="Abrir menú">☰</button><nav id="nav"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#contacto">Pedidos</a><a href="#admin">Admin</a></nav></header>
-<main>
-<section class="hero" id="inicio"><div class="hero-copy"><span class="eyebrow">HECHO A MANO · URUGUAY</span><h1>Una maceta única,<br><em>como tu espacio.</em></h1><p>Diseñamos macetas personalizadas para darle vida, color y personalidad a cada rincón.</p><a class="btn" href="#catalogo">Ver catálogo</a></div><img src="public/img/maceta1.jpg" alt="Maceta personalizada con nombre y flores"></section>
-<section class="intro" id="nosotros"><p class="eyebrow">NUESTRO EMPRENDIMIENTO</p><h2>Pequeños detalles, grandes sonrisas.</h2><p>En ECOMACET creamos macetas decorativas personalizadas. Elegí el diseño, el nombre y los colores para tener una pieza especial o regalar algo diferente.</p></section>
-<section class="catalog" id="catalogo"><div class="section-head"><div><p class="eyebrow">ELEGÍ TU FAVORITA</p><h2>Nuestro catálogo</h2></div><p>Precios expresados en pesos uruguayos ($U).</p></div><div class="products" id="products"></div></section>
-<section class="custom"><div><p class="eyebrow">HECHA PARA VOS</p><h2>¿Tenés una idea especial?</h2><p>Contanos qué nombre, colores o estilo te gustaría y armamos una maceta a tu gusto.</p><a href="#contacto" class="btn light">Personalizar mi maceta</a></div><img src="public/img/maceta4.jpg" alt="Maceta terracota personalizada con flores"></section>
-<section class="recommend"><p class="eyebrow">ASISTENTE ECOMACET</p><h2>Encontrá tu maceta ideal</h2><p>Elegí dónde la vas a colocar y te recomendamos una opción.</p><div class="recommend-box"><label for="place">¿Dónde irá tu maceta?</label><select id="place"><option value="interior">En el interior de casa</option><option value="exterior">En patio o balcón</option><option value="regalo">Es para regalar</option></select><button class="btn" id="recommendBtn">Recomendarme una</button><p id="recommendResult" aria-live="polite"></p></div></section>
-<section class="contact" id="contacto"><div><p class="eyebrow">ESTAMOS PARA AYUDARTE</p><h2>Hacé tu pedido</h2><p>Completá el formulario y dejanos los detalles de tu maceta personalizada.</p><p class="contact-note">También podés escribirnos para consultar diseños, disponibilidad y entregas.</p></div><form id="orderForm"><label>Tu nombre<input name="nombre" required placeholder="Nombre y apellido"></label><label>Correo electrónico<input name="email" type="email" required placeholder="tunombre@correo.com"></label><label>Producto de interés<select name="producto" id="productSelect"><option>Maceta Martina</option><option>Maceta Carita feliz</option><option>Maceta Lucas</option><option>Maceta Sofi</option><option>Diseño personalizado</option></select></label><label>Contanos tu idea<textarea name="mensaje" rows="4" required placeholder="Nombre para la maceta, colores, tamaño..."></textarea></label><button class="btn" type="submit">Enviar pedido</button><p id="formMessage" aria-live="polite"></p></form></section>
-<section class="admin" id="admin"><details><summary>Acceso de administración</summary><form id="adminForm"><label>Usuario<input id="adminUser" required></label><label>Contraseña<input id="adminPass" type="password" required></label><button class="btn" type="submit">Ingresar</button></form><div id="adminPanel" hidden><h3>Pedidos recibidos en ECOMACET</h3><div id="ordersList"></div><button id="logoutBtn" class="btn secondary">Cerrar sesión</button></div><p class="small">Modo demostración local. Para administrar pedidos reales, configurá el backend incluido.</p></details></section>
-</main><footer><a class="logo" href="#inicio">🌿 ECOMACET</a><p>Macetas personalizadas con amor · Uruguay</p><small>© 2026 ECOMACET. Todos los derechos reservados.</small></footer>
-<script src="script.js"></script></body></html>
+  <header class="header">
+    <a class="logo" href="#inicio">🌿 ECOMACET</a>
+    <button class="menu" id="menuBtn" type="button" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Pedidos</a>
+      <a href="#admin">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">HECHO A MANO · URUGUAY</span>
+        <h1>Una maceta única,<br><em>como tu espacio.</em></h1>
+        <p>Diseñamos macetas personalizadas para darle vida, color y personalidad a cada rincón.</p>
+        <a class="btn" href="#catalogo">Ver catálogo</a>
+      </div>
+      <img src="./public/img/maceta1.jpg" alt="Maceta personalizada con nombre y flores">
+    </section>
+
+    <section class="intro" id="nosotros">
+      <p class="eyebrow">NUESTRO EMPRENDIMIENTO</p>
+      <h2>Pequeños detalles, grandes sonrisas.</h2>
+      <p>En ECOMACET creamos macetas decorativas personalizadas. Elegí el diseño, el nombre y los colores para tener una pieza especial o regalar algo diferente.</p>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">ELEGÍ TU FAVORITA</p>
+          <h2>Nuestro catálogo</h2>
+        </div>
+        <p>Precios expresados en pesos uruguayos ($U).</p>
+      </div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="custom">
+      <div>
+        <p class="eyebrow">HECHA PARA VOS</p>
+        <h2>¿Tenés una idea especial?</h2>
+        <p>Contanos qué nombre, colores o estilo te gustaría y armamos una maceta a tu gusto.</p>
+        <a href="#contacto" class="btn light">Personalizar mi maceta</a>
+      </div>
+      <img src="./public/img/maceta4.jpg" alt="Maceta terracota personalizada con flores">
+    </section>
+
+    <section class="recommend">
+      <p class="eyebrow">ASISTENTE ECOMACET</p>
+      <h2>Encontrá tu maceta ideal</h2>
+      <p>Elegí dónde la vas a colocar y te recomendamos una opción.</p>
+      <div class="recommend-box">
+        <label for="place">¿Dónde irá tu maceta?</label>
+        <select id="place">
+          <option value="interior">En el interior de casa</option>
+          <option value="exterior">En patio o balcón</option>
+          <option value="regalo">Es para regalar</option>
+        </select>
+        <button class="btn" id="recommendBtn" type="button">Recomendarme una</button>
+        <p id="recommendResult" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div>
+        <p class="eyebrow">ESTAMOS PARA AYUDARTE</p>
+        <h2>Hacé tu pedido</h2>
+        <p>Completá el formulario y dejanos los detalles de tu maceta personalizada.</p>
+        <p class="contact-note">También podés escribirnos para consultar diseños, disponibilidad y entregas.</p>
+      </div>
+      <form id="orderForm">
+        <label>Tu nombre<input name="nombre" required placeholder="Nombre y apellido"></label>
+        <label>Correo electrónico<input name="email" type="email" required placeholder="tunombre@correo.com"></label>
+        <label>Producto de interés
+          <select name="producto" id="productSelect">
+            <option>Maceta Martina</option>
+            <option>Maceta Carita feliz</option>
+            <option>Maceta Lucas</option>
+            <option>Maceta Sofi</option>
+            <option>Diseño personalizado</option>
+          </select>
+        </label>
+        <label>Contanos tu idea<textarea name="mensaje" rows="4" required placeholder="Nombre para la maceta, colores, tamaño..."></textarea></label>
+        <button class="btn" type="submit">Enviar pedido</button>
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="admin" id="admin">
+      <details>
+        <summary>Acceso de administración</summary>
+        <form id="adminForm">
+          <label>Usuario<input id="adminUser" name="usuario" required></label>
+          <label>Contraseña<input id="adminPass" name="password" type="password" required></label>
+          <button class="btn" type="submit">Ingresar</button>
+        </form>
+        <div id="adminPanel" hidden>
+          <h3>Pedidos recibidos en ECOMACET</h3>
+          <div id="ordersList"></div>
+          <button id="logoutBtn" class="btn secondary" type="button">Cerrar sesión</button>
+        </div>
+        <p class="small">Modo demostración local. Para administrar pedidos reales, configurá el backend incluido.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#inicio">🌿 ECOMACET</a>
+    <p>Macetas personalizadas con amor · Uruguay</p>
+    <small>© 2026 ECOMACET. Todos los derechos reservados.</small>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
